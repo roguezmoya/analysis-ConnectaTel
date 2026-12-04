@@ -21,7 +21,7 @@ Entender cómo usan los clientes de ConnectaTel (México y Colombia) los servici
 7. **Insight ejecutivo:** problemas de datos, segmentos y recomendaciones comerciales.
 
 ## Cómo ejecutar
-1. Abre `ConnectaTel_completo.ipynb` en Google Colab o Jupyter.
+1. Abre `S7 Version-Estudiante-Project-ConnectaTel (Final).ipynb` en Google Colab o Jupyter.
 2. Coloca `plans.csv`, `users_latam.csv` y `usage.csv` en la carpeta `/datasets/` (o ajusta las rutas en la celda 1.1).
 3. Ejecuta **Run all**. Librerías: `pandas`, `numpy`, `seaborn`, `matplotlib`.
 
